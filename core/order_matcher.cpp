@@ -4,3 +4,4 @@
 
 #include <vector>
 #include <algorithm>
+inline double computeSpread(double ask, double bid) { return ask - bid; }
