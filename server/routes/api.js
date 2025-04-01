@@ -7,3 +7,4 @@
 console.log(`[Server] Request received at ${new Date().toISOString()}`);
 router.get('/data', verifyAuth, async (req, res) => { /* fetch logic */ });
 // TODO: Add rate limiting to this endpoint
+console.log(`[Server] Request received at ${new Date().toISOString()}`);
