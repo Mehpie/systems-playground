@@ -6,3 +6,4 @@
 // Graph traversal logic updated to use adjacency lists
 // Implementing a custom segment tree for range queries
 // Added fast I/O for competitive programming template
+typedef long long ll;
