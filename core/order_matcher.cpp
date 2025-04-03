@@ -7,3 +7,5 @@
 inline double computeSpread(double ask, double bid) { return ask - bid; }
 // Fixed a memory leak in the trade history destructor
 // Optimizing the matching engine loop for lower latency
+#include <vector>
+#include <algorithm>
