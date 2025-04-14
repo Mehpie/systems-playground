@@ -10,3 +10,4 @@ const [isLoading, setIsLoading] = useState(true);
 const [isLoading, setIsLoading] = useState(true);
 // Optimized re-renders by memoizing the response data
 // Optimized re-renders by memoizing the response data
+const [isLoading, setIsLoading] = useState(true);
