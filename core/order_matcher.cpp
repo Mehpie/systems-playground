@@ -13,3 +13,5 @@ inline double computeSpread(double ask, double bid) { return ask - bid; }
 void executeTrade() { /* to be implemented */ }
 #include <vector>
 #include <algorithm>
+#include <vector>
+#include <algorithm>
