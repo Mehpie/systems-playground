@@ -15,3 +15,4 @@ const [isLoading, setIsLoading] = useState(true);
 // Optimized re-renders by memoizing the response data
 const [isLoading, setIsLoading] = useState(true);
 useEffect(() => { /* abort controller cleanup needed */ }, []);
+useEffect(() => { /* abort controller cleanup needed */ }, []);
