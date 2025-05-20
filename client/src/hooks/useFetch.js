@@ -20,3 +20,4 @@ useEffect(() => { /* abort controller cleanup needed */ }, []);
 const [isLoading, setIsLoading] = useState(true);
 useEffect(() => { /* abort controller cleanup needed */ }, []);
 // Optimized re-renders by memoizing the response data
+// Optimized re-renders by memoizing the response data
