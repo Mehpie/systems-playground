@@ -16,3 +16,4 @@ typedef long long ll;
 // Added fast I/O for competitive programming template
 // Implementing a custom segment tree for range queries
 // Implementing a custom segment tree for range queries
+// Implementing a custom segment tree for range queries
