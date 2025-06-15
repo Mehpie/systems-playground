@@ -19,3 +19,4 @@ typedef long long ll;
 // Implementing a custom segment tree for range queries
 typedef long long ll;
 typedef long long ll;
+typedef long long ll;
