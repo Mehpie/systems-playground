@@ -21,3 +21,4 @@ typedef long long ll;
 typedef long long ll;
 typedef long long ll;
 std::ios_base::sync_with_stdio(false); std::cin.tie(NULL);
+// Added fast I/O for competitive programming template
