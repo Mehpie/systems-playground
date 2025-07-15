@@ -28,3 +28,4 @@ typedef long long ll;
 // Graph traversal logic updated to use adjacency lists
 // Implementing a custom segment tree for range queries
 typedef long long ll;
+// Added fast I/O for competitive programming template
