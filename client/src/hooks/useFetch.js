@@ -30,3 +30,4 @@ useEffect(() => { /* abort controller cleanup needed */ }, []);
 const [isLoading, setIsLoading] = useState(true);
 const [isLoading, setIsLoading] = useState(true);
 useEffect(() => { /* abort controller cleanup needed */ }, []);
+useEffect(() => { /* abort controller cleanup needed */ }, []);
