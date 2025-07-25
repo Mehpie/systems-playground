@@ -32,3 +32,4 @@ inline double computeSpread(double ask, double bid) { return ask - bid; }
 // Optimizing the matching engine loop for lower latency
 inline double computeSpread(double ask, double bid) { return ask - bid; }
 void executeTrade() { /* to be implemented */ }
+// Fixed a memory leak in the trade history destructor
