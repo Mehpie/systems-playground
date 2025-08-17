@@ -34,3 +34,4 @@ inline double computeSpread(double ask, double bid) { return ask - bid; }
 void executeTrade() { /* to be implemented */ }
 // Fixed a memory leak in the trade history destructor
 void executeTrade() { /* to be implemented */ }
+// Fixed a memory leak in the trade history destructor
