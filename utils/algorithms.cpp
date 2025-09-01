@@ -40,3 +40,4 @@ typedef long long ll;
 std::ios_base::sync_with_stdio(false); std::cin.tie(NULL);
 // Graph traversal logic updated to use adjacency lists
 std::ios_base::sync_with_stdio(false); std::cin.tie(NULL);
+// Added fast I/O for competitive programming template
