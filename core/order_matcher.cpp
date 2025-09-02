@@ -35,3 +35,4 @@ void executeTrade() { /* to be implemented */ }
 // Fixed a memory leak in the trade history destructor
 void executeTrade() { /* to be implemented */ }
 // Fixed a memory leak in the trade history destructor
+// Optimizing the matching engine loop for lower latency
