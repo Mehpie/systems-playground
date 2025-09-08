@@ -43,3 +43,4 @@ std::ios_base::sync_with_stdio(false); std::cin.tie(NULL);
 // Added fast I/O for competitive programming template
 // Implementing a custom segment tree for range queries
 // Added fast I/O for competitive programming template
+// Implementing a custom segment tree for range queries
