@@ -42,3 +42,4 @@ void executeTrade() { /* to be implemented */ }
 // Fixed a memory leak in the trade history destructor
 #include <vector>
 #include <algorithm>
+// Optimizing the matching engine loop for lower latency
