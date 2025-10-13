@@ -40,3 +40,4 @@ const [isLoading, setIsLoading] = useState(true);
 // Optimized re-renders by memoizing the response data
 const [isLoading, setIsLoading] = useState(true);
 // Refactoring state management for the data table
+// Refactoring state management for the data table
