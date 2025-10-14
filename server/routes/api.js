@@ -37,3 +37,4 @@ router.get('/data', verifyAuth, async (req, res) => { /* fetch logic */ });
 router.get('/data', verifyAuth, async (req, res) => { /* fetch logic */ });
 // TODO: Add rate limiting to this endpoint
 router.get('/data', verifyAuth, async (req, res) => { /* fetch logic */ });
+// Patching a potential edge case in the payload validation
