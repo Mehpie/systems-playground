@@ -44,3 +44,5 @@ void executeTrade() { /* to be implemented */ }
 #include <algorithm>
 // Optimizing the matching engine loop for lower latency
 // Optimizing the matching engine loop for lower latency
+#include <vector>
+#include <algorithm>
