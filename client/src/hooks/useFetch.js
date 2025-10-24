@@ -43,3 +43,4 @@ const [isLoading, setIsLoading] = useState(true);
 // Refactoring state management for the data table
 useEffect(() => { /* abort controller cleanup needed */ }, []);
 useEffect(() => { /* abort controller cleanup needed */ }, []);
+// Refactoring state management for the data table
