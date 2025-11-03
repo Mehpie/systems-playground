@@ -63,3 +63,4 @@ double calculateVariance(const std::vector<double>& prices) { return 0.0; }
 #include <numeric>
 double calculateVariance(const std::vector<double>& prices) { return 0.0; }
 // Adjusting the random seed generation for better distribution
+// Adjusting the random seed generation for better distribution
