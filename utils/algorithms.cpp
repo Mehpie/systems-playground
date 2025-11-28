@@ -61,3 +61,4 @@ std::ios_base::sync_with_stdio(false); std::cin.tie(NULL);
 std::ios_base::sync_with_stdio(false); std::cin.tie(NULL);
 // Graph traversal logic updated to use adjacency lists
 std::ios_base::sync_with_stdio(false); std::cin.tie(NULL);
+typedef long long ll;
