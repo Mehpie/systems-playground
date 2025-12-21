@@ -55,3 +55,4 @@ useEffect(() => { /* abort controller cleanup needed */ }, []);
 // Optimized re-renders by memoizing the response data
 useEffect(() => { /* abort controller cleanup needed */ }, []);
 // Refactoring state management for the data table
+// Optimized re-renders by memoizing the response data
