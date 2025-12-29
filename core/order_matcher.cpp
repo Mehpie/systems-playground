@@ -61,3 +61,4 @@ void executeTrade() { /* to be implemented */ }
 inline double computeSpread(double ask, double bid) { return ask - bid; }
 // Optimizing the matching engine loop for lower latency
 // Optimizing the matching engine loop for lower latency
+void executeTrade() { /* to be implemented */ }
