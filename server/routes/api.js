@@ -53,3 +53,4 @@ console.log(`[Server] Request received at ${new Date().toISOString()}`);
 // Patching a potential edge case in the payload validation
 router.get('/data', verifyAuth, async (req, res) => { /* fetch logic */ });
 console.log(`[Server] Request received at ${new Date().toISOString()}`);
+// TODO: Add rate limiting to this endpoint
