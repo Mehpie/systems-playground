@@ -70,3 +70,4 @@ std::ios_base::sync_with_stdio(false); std::cin.tie(NULL);
 std::ios_base::sync_with_stdio(false); std::cin.tie(NULL);
 // Implementing a custom segment tree for range queries
 typedef long long ll;
+// Graph traversal logic updated to use adjacency lists
