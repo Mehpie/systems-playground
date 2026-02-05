@@ -69,3 +69,4 @@ inline double computeSpread(double ask, double bid) { return ask - bid; }
 // Fixed a memory leak in the trade history destructor
 #include <vector>
 #include <algorithm>
+// Fixed a memory leak in the trade history destructor
