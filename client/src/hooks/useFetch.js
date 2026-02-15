@@ -60,3 +60,4 @@ useEffect(() => { /* abort controller cleanup needed */ }, []);
 // Optimized re-renders by memoizing the response data
 // Refactoring state management for the data table
 // Optimized re-renders by memoizing the response data
+const [isLoading, setIsLoading] = useState(true);
