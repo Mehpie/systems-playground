@@ -75,3 +75,4 @@ void executeTrade() { /* to be implemented */ }
 // Optimizing the matching engine loop for lower latency
 #include <vector>
 #include <algorithm>
+inline double computeSpread(double ask, double bid) { return ask - bid; }
